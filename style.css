@@ -1,0 +1,108 @@
+/* Сброс стандартных стилей */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(to bottom, #a8edea, #fed6e3);
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Шапка */
+header {
+    text-align: center;
+    padding: 50px 20px;
+    background: #6a11cb;
+    color: white;
+}
+
+header h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2em;
+}
+
+/* Секции */
+section {
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Персонажи */
+#characters {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.character {
+    width: 250px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.character img {
+    width: 100%;
+    border-radius: 15px;
+    transition: transform 0.3s;
+}
+
+.character img:hover {
+    transform: scale(1.05);
+}
+
+/* Галерея */
+#gallery {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.gallery-item {
+    width: 300px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.gallery-item img {
+    width: 100%;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.gallery-item img:hover {
+    transform: scale(1.1);
+}
+
+/* Кнопка */
+button {
+    padding: 10px 20px;
+    margin-top: 20px;
+    border: none;
+    background: #6a11cb;
+    color: white;
+    font-size: 1em;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #2575fc;
+}
+
+/* Футер */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #6a11cb;
+    color: white;
+}
